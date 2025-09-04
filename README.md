@@ -1,5 +1,5 @@
-# Merged Whisper Security – Network Design & Security Integration
-Author: Taylor Ramble
+# Whisper Security – Network Design & Security Integration
+Author: Idus Erediauwa
 ---
 
 ## Project Overview
